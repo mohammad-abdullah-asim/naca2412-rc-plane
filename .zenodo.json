@@ -1,0 +1,28 @@
+{
+  "title": "NACA 2412 RC Plane: Open-Source CAD with Internal Structure",
+  "upload_type": "other",
+  "description": "<p>A SolidWorks model of a complete built-up RC plane: a 1.96 m NACA 2412 wing, a fuselage built as a box of 2 mm sheet, a conventional tail and tricycle landing gear. The internal structure is modelled: a firewall and five formers, nose and wing doublers, battery and servo trays, a two-door payload bay with latch plates for dropping two payloads one at a time, a hatch and a curved centre cover over the wing saddle, and a built-up stabiliser, elevator, fin and rudder with ribs and spars. The motor, servos, battery, receiver and payloads are simple placeholder bodies.</p><p>Includes native SolidWorks files, a STEP file for other CAD programs, DXF cut files and a parts list for every flat wood part of the fuselage and tail, printable 1:1 templates, renders and a general-arrangement drawing with the main dimensions. Designed for the 2026 DBFC competition rules (GIKI, Pakistan). Built and flown at DBFC 2026. The wing on its own is published separately (DOI 10.5281/zenodo.24987155).</p>",
+  "creators": [
+    {
+      "name": "Asim, Mohammad Abdullah"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "RC aircraft",
+    "aircraft design",
+    "NACA 2412",
+    "DBFC",
+    "CAD",
+    "SolidWorks"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24987155",
+      "relation": "hasPart",
+      "scheme": "doi"
+    }
+  ],
+  "version": "1.0.0",
+  "language": "eng"
+}

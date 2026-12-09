@@ -1,0 +1,67 @@
+Part ID,Assembly,Description,Thickness in the model (mm),Quantity,Length x width (mm),DXF file,Notes
+FUS-SIDE-L,Fuselage,"Left side (+Z side, with the arming-plug hole), unrolled: the tail boom is bent 2.8 deg inward at X 300",2,1,1076.6 x 131.1,fus-side-l.dxf,"Full height; the bottom, deck and end wall fit between the sides."
+FUS-SIDE-R,Fuselage,"Right side, unrolled: the tail boom is bent 2.8 deg inward at X 300",2,1,1076.6 x 131.1,fus-side-r.dxf,"Full height; the bottom, deck and end wall fit between the sides."
+FUS-BOTTOM,Fuselage,"Bottom, unrolled (bent up 4 deg at X 265), with the two payload-door openings",2,1,1075.3 x 76.0,fus-bottom.dxf,Fits between the sides.
+FUS-DECK,Fuselage,"Top deck from the back of the centre cover to the tail, unrolled (curved at the front)",2,1,539.9 x 76.0,fus-deck.dxf,Fits between the sides. Developed length of the inner surface; trim to fit.
+FUS-TOP-1,Fuselage,Top strip ahead of the front hatch (X -245 to -235),2,1,76.0 x 10.0,fus-top-1.dxf,Fits between the sides.
+FUS-TOP-2,Fuselage,"Top strip between the front hatch and the centre cover (X -5 to 24), bent up at the front of the wing saddle",2,1,76.0 x 35.5,fus-top-2.dxf,Fits between the sides. Developed (mid-thickness) length; trim to fit.
+FUS-COVER,Fuselage,"Centre cover over the wing saddle (X 20 to 290), curved",2,1,273.3 x 80.0,fus-cover.dxf,Sits on top of the sides. Developed length of the outer surface; trim to fit.
+FUS-ENDWALL,Fuselage,"Tail end wall, below the stabiliser slot (X 829 to 831)",2,1,24.2 x 22.7,fus-endwall.dxf,
+FUS-ENDWALL-TOP,Fuselage,"Tail end wall strip, above the stabiliser slot",2,1,24.2 x 2.6,fus-endwall-top.dxf,
+FUS-F1,Fuselage,"Firewall F1 (X -245 to -239), motor and nose-gear holes",6,1,110.0 x 76.0,fus-f1.dxf,6 mm: glue two 3 mm layers.
+FUS-F2,Fuselage,"Former F2 (X -34), front wall of the payload bay",3,1,76.0 x 61.0,fus-f2.dxf,
+FUS-F3,Fuselage,"Former F3 (X 199), back wall of the payload bay",3,1,116.0 x 76.0,fus-f3.dxf,
+FUS-F4,Fuselage,"Former F4 (X 262), back of the tail-servo bay",3,1,103.2 x 76.0,fus-f4.dxf,
+FUS-F5,Fuselage,Former F5 (X 517),3,1,65.2 x 54.5,fus-f5.dxf,
+FUS-F6,Fuselage,"Former F6 (X 735), just ahead of the tail",3,1,42.4 x 33.1,fus-f6.dxf,
+FUS-NDBL,Fuselage,"Nose doubler (one each side, inside)",3,2,110.0 x 99.0,fus-ndbl.dxf,
+FUS-WDBL,Fuselage,"Wing doubler (one each side, inside), joiner-sleeve, pin and bolt holes",3,2,170.0 x 32.0,fus-wdbl.dxf,Mirror one of the two: flip it over.
+FUS-BATT,Fuselage,Battery tray,3,1,255.0 x 76.0,fus-batt.dxf,
+FUS-TSERVO,Fuselage,Tail-servo tray,3,1,76.0 x 60.0,fus-tservo.dxf,
+FUS-GEARPL,Fuselage,"Main-gear plate (on the floor, X 202 to 262)",3,1,76.0 x 60.0,fus-gearpl.dxf,
+FUS-HATCH,Fuselage,Front hatch (X -235 to -5),2,1,230.0 x 80.0,fus-hatch.dxf,The model has two identical overlapping hatch bodies; cut one.
+FUS-DOOR1,Fuselage,Front payload door,2,1,101.5 x 65.0,fus-door1.dxf,
+FUS-DOOR2,Fuselage,Rear payload door,2,1,106.5 x 65.0,fus-door2.dxf,
+FUS-HRAIL,Fuselage,Front-hatch rail (one each side),5,2,140.0 x 5.0,fus-hrail.dxf,
+FUS-PRAIL,Fuselage,Payload-bay floor rail (one each side),5,2,230.0 x 5.0,fus-prail.dxf,
+FUS-STEER-PL,Fuselage,Steering-servo plate,3,1,40.0 x 30.0,fus-steer-pl.dxf,
+FUS-STEER-UP,Fuselage,Steering-servo plate upright (one each side),3,2,40.0 x 15.5,fus-steer-up.dxf,
+FUS-LATCH-1,Fuselage,Front payload latch plate,3,1,61.0 x 19.0,fus-latch-1.dxf,
+FUS-LATCH-2,Fuselage,Rear payload latch plate,3,1,44.0 x 17.5,fus-latch-2.dxf,
+FUS-K,Fuselage,"Door keeper (K1, K2)",5,2,13.0 x 5.5,fus-k.dxf,
+FUS-G1,Fuselage,Latch-pin guide G1,4,1,13.0 x 5.5,fus-g1.dxf,4 mm: glue two 2 mm layers.
+FUS-PINSOCK,Fuselage,Wing-pin socket block (one each side),15,2,15.0 x 15.0,fus-pinsock.dxf,15 mm block: glue three 5 mm layers per socket (6 layers in all).
+FUS-FINSOCK,Fuselage,Fin socket block at the tail (X 717 to 735),16,1,30.0 x 18.0,fus-finsock.dxf,16 mm block: laminate from 5 mm and 1 mm layers; slot the middle layers for the 5 mm fin spar rod.
+HT-RIB,Horizontal tail,Stabiliser rib,2,9,87.5 x 14.0,ht-rib.dxf,
+HT-RIB-TIP,Horizontal tail,Stabiliser tip rib,3,2,87.5 x 14.0,ht-rib-tip.dxf,
+HT-LE,Horizontal tail,Stabiliser leading edge (round the front after gluing),5,1,600.0 x 6.9,ht-le.dxf,"Shaped in the model (bevelled, rounded or tapered in thickness): cut this outline, then sand to the model."
+HT-TE,Horizontal tail,Stabiliser trailing-edge piece between ribs (hinge line),5,8,58.0 x 11.2,ht-te.dxf,"Shaped in the model (bevelled, rounded or tapered in thickness): cut this outline, then sand to the model."
+HT-TE-END,Horizontal tail,"Stabiliser trailing-edge piece, outermost bays",5,2,56.0 x 11.2,ht-te-end.dxf,"Shaped in the model (bevelled, rounded or tapered in thickness): cut this outline, then sand to the model."
+ELEV-RIB,Horizontal tail,Elevator rib,2,9,46.5 x 10.3,elev-rib.dxf,
+ELEV-RIB-TIP,Horizontal tail,Elevator tip rib,3,2,46.5 x 10.3,elev-rib-tip.dxf,
+ELEV-LE,Horizontal tail,Elevator leading-edge piece between ribs (bevel for the hinge),5,8,58.0 x 10.2,elev-le.dxf,"Shaped in the model (bevelled, rounded or tapered in thickness): cut this outline, then sand to the model."
+ELEV-LE-END,Horizontal tail,"Elevator leading-edge piece, outermost bays",5,2,56.0 x 10.2,elev-le-end.dxf,"Shaped in the model (bevelled, rounded or tapered in thickness): cut this outline, then sand to the model."
+ELEV-TE,Horizontal tail,Elevator trailing edge (sand to a wedge),3.3,1,600.0 x 15.1,elev-te.dxf,"Shaped in the model (bevelled, rounded or tapered in thickness): cut this outline, then sand to the model."
+ELEV-HORN,Horizontal tail,Elevator horn block,9.8,1,25.5 x 20.0,elev-horn.dxf,"Block: laminate sheet to about 10 mm, cut this outline, then sand to the shape in the model."
+FIN-RIB-1,Vertical tail,Fin root rib,3,1,161.0 x 20.8,fin-rib-1.dxf,
+FIN-RIB-2,Vertical tail,Fin rib 2,2,1,120.5 x 18.9,fin-rib-2.dxf,
+FIN-RIB-3,Vertical tail,Fin rib 3,2,1,108.7 x 17.2,fin-rib-3.dxf,
+FIN-RIB-4,Vertical tail,Fin rib 4,2,1,96.9 x 15.4,fin-rib-4.dxf,
+FIN-RIB-5,Vertical tail,Fin tip rib,3,1,85.0 x 13.6,fin-rib-5.dxf,
+FIN-LE,Vertical tail,Fin leading edge (round the front after gluing),4.8,1,283.0 x 8.6,fin-le.dxf,"Shaped in the model (bevelled, rounded or tapered in thickness): cut this outline, then sand to the model."
+FIN-RSPAR-1,Vertical tail,Fin rear spar piece 1 (bottom to top),5,1,65.0 x 16.3,fin-rspar-1.dxf,
+FIN-RSPAR-2,Vertical tail,Fin rear spar piece 2 (bottom to top),5,1,65.6 x 15.0,fin-rspar-2.dxf,"Shaped in the model (bevelled, rounded or tapered in thickness): cut this outline, then sand to the model."
+FIN-RSPAR-3,Vertical tail,Fin rear spar piece 3 (bottom to top),5,1,65.6 x 13.6,fin-rspar-3.dxf,"Shaped in the model (bevelled, rounded or tapered in thickness): cut this outline, then sand to the model."
+FIN-RSPAR-4,Vertical tail,Fin rear spar piece 4 (bottom to top),5,1,65.6 x 12.3,fin-rspar-4.dxf,"Shaped in the model (bevelled, rounded or tapered in thickness): cut this outline, then sand to the model."
+FIN-BLOCK,Vertical tail,Block at the foot of the fin rear spar,15.7,1,29.0 x 21.0,fin-block.dxf,"Block: laminate sheet to about 16 mm, cut this outline, then sand to the shape in the model."
+RUD-RIB-1,Vertical tail,Rudder rib 1 (bottom to top),2,1,73.4 x 14.7,rud-rib-1.dxf,
+RUD-RIB-2,Vertical tail,Rudder rib 2 (bottom to top),2,1,68.5 x 13.9,rud-rib-2.dxf,
+RUD-RIB-3,Vertical tail,Rudder rib 3 (bottom to top),2,1,60.6 x 12.6,rud-rib-3.dxf,
+RUD-RIB-4,Vertical tail,Rudder rib 4 (bottom to top),2,1,52.7 x 11.3,rud-rib-4.dxf,
+RUD-RIB-5,Vertical tail,Rudder rib 5 (bottom to top),3,1,44.9 x 10.0,rud-rib-5.dxf,
+RUD-LE-1,Vertical tail,"Rudder leading-edge piece 1 (bottom to top, bevel for the hinge)",5,1,40.4 x 14.7,rud-le-1.dxf,"Shaped in the model (bevelled, rounded or tapered in thickness): cut this outline, then sand to the model."
+RUD-LE-2,Vertical tail,"Rudder leading-edge piece 2 (bottom to top, bevel for the hinge)",5,1,65.6 x 13.9,rud-le-2.dxf,"Shaped in the model (bevelled, rounded or tapered in thickness): cut this outline, then sand to the model."
+RUD-LE-3,Vertical tail,"Rudder leading-edge piece 3 (bottom to top, bevel for the hinge)",5,1,65.6 x 12.6,rud-le-3.dxf,"Shaped in the model (bevelled, rounded or tapered in thickness): cut this outline, then sand to the model."
+RUD-LE-4,Vertical tail,"Rudder leading-edge piece 4 (bottom to top, bevel for the hinge)",5,1,65.6 x 11.2,rud-le-4.dxf,"Shaped in the model (bevelled, rounded or tapered in thickness): cut this outline, then sand to the model."
+RUD-TE,Vertical tail,Rudder trailing edge (sand to a wedge),3.4,1,244.0 x 15.1,rud-te.dxf,"Shaped in the model (bevelled, rounded or tapered in thickness): cut this outline, then sand to the model."
+RUD-HORN,Vertical tail,Rudder horn block,14.5,1,25.8 x 20.0,rud-horn.dxf,"Block: laminate sheet to about 15 mm, cut this outline, then sand to the shape in the model."

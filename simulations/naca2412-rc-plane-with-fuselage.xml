@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE explane>
+<explane version="1.0">
+    <Units>
+        <length_unit_to_meter>1</length_unit_to_meter>
+        <mass_unit_to_kg>1</mass_unit_to_kg>
+    </Units>
+    <Plane>
+        <Name>NACA 2412 RC Plane with fuselage</Name>
+        <Description>DBFC 2026 plane (GIKI) with its fuselage. Wing NACA 2412, 1960 mm span, chord 300 to 210 mm, +3 deg incidence. Tail NACA 0009. Box fuselage, motor and spinner from 17 cross-sections measured from the SolidWorks model.</Description>
+        <Inertia/>
+        <has_body>true</has_body>
+        <body>
+            <Name>NACA 2412 RC Plane with fuselage_body</Name>
+            <Color>
+                <red>98</red>
+                <green>102</green>
+                <blue>156</blue>
+                <alpha>255</alpha>
+            </Color>
+            <Description></Description>
+            <Position>          0,           0,           0</Position>
+            <Type>FLATPANELS</Type>
+            <Panel_Stripes>
+                <stripe_0>2</stripe_0>
+                <stripe_1>2</stripe_1>
+                <stripe_2>2</stripe_2>
+                <stripe_3>2</stripe_3>
+                <stripe_4>7</stripe_4>
+            </Panel_Stripes>
+            <Inertia>
+                <Volume_Mass>  0.000</Volume_Mass>
+            </Inertia>
+            <frame>
+                <x_panels>3</x_panels>
+                <Position>     -0.337,           0,           0</Position>
+                <point>     -0.337,           0,     -0.0355</point>
+                <point>     -0.337,      0.0011,     -0.0359</point>
+                <point>     -0.337,      0.0015,      -0.037</point>
+                <point>     -0.337,      0.0011,     -0.0381</point>
+                <point>     -0.337,           0,     -0.0385</point>
+            </frame>
+            <frame>
+                <x_panels>3</x_panels>
+                <Position>     -0.327,           0,           0</Position>
+                <point>     -0.327,           0,      -0.027</point>
+                <point>     -0.327,      0.0071,     -0.0299</point>
+                <point>     -0.327,        0.01,      -0.037</point>
+                <point>     -0.327,      0.0071,     -0.0441</point>
+                <point>     -0.327,           0,      -0.047</point>
+            </frame>
+            <frame>
+                <x_panels>3</x_panels>
+                <Position>     -0.312,           0,           0</Position>
+                <point>     -0.312,           0,       -0.02</point>
+                <point>     -0.312,       0.012,      -0.025</point>
+                <point>     -0.312,       0.017,      -0.037</point>
+                <point>     -0.312,       0.012,      -0.049</point>
+                <point>     -0.312,           0,      -0.054</point>
+            </frame>
+            <frame>
+                <x_panels>3</x_panels>
+                <Position>       -0.3,           0,           0</Position>
+                <point>       -0.3,           0,      -0.019</point>
+                <point>       -0.3,      0.0127,     -0.0243</point>
+                <point>       -0.3,       0.018,      -0.037</point>
+                <point>       -0.3,      0.0127,     -0.0497</point>
+                <point>       -0.3,           0,      -0.055</point>
+            </frame>
+            <frame>
+                <x_panels>3</x_panels>
+                <Position>     -0.252,           0,           0</Position>
+                <point>     -0.252,           0,      -0.019</point>
+                <point>     -0.252,      0.0127,     -0.0243</point>
+                <point>     -0.252,       0.018,      -0.037</point>
+                <point>     -0.252,      0.0127,     -0.0497</point>
+                <point>     -0.252,           0,      -0.055</point>
+            </frame>
+            <frame>
+                <x_panels>3</x_panels>
+                <Position>     -0.246,           0,           0</Position>
+                <point>     -0.246,           0,      -0.002</point>
+                <point>     -0.246,        0.04,      -0.002</point>
+                <point>     -0.246,        0.04,      -0.058</point>
+                <point>     -0.246,        0.04,      -0.114</point>
+                <point>     -0.246,           0,      -0.114</point>
+            </frame>
+            <frame>
+                <x_panels>3</x_panels>
+                <Position>       -0.1,           0,           0</Position>
+                <point>       -0.1,           0,      -0.002</point>
+                <point>       -0.1,        0.04,      -0.002</point>
+                <point>       -0.1,        0.04,      -0.058</point>
+                <point>       -0.1,        0.04,      -0.114</point>
+                <point>       -0.1,           0,      -0.114</point>
+            </frame>
+            <frame>
+                <x_panels>3</x_panels>
+                <Position>     -0.008,           0,           0</Position>
+                <point>     -0.008,           0,      -0.002</point>
+                <point>     -0.008,        0.04,      -0.002</point>
+                <point>     -0.008,        0.04,      -0.058</point>
+                <point>     -0.008,        0.04,      -0.114</point>
+                <point>     -0.008,           0,      -0.114</point>
+            </frame>
+            <frame>
+                <x_panels>3</x_panels>
+                <Position>      0.025,           0,           0</Position>
+                <point>      0.025,           0,     -0.0143</point>
+                <point>      0.025,        0.04,     -0.0143</point>
+                <point>      0.025,        0.04,     -0.0641</point>
+                <point>      0.025,        0.04,      -0.114</point>
+                <point>      0.025,           0,      -0.114</point>
+            </frame>
+            <frame>
+                <x_panels>3</x_panels>
+                <Position>       0.06,           0,           0</Position>
+                <point>       0.06,           0,     -0.0179</point>
+                <point>       0.06,        0.04,     -0.0179</point>
+                <point>       0.06,        0.04,     -0.0659</point>
+                <point>       0.06,        0.04,      -0.114</point>
+                <point>       0.06,           0,      -0.114</point>
+            </frame>
+            <frame>
+                <x_panels>3</x_panels>
+                <Position>       0.15,           0,           0</Position>
+                <point>       0.15,           0,     -0.0199</point>
+                <point>       0.15,        0.04,     -0.0199</point>
+                <point>       0.15,        0.04,     -0.0669</point>
+                <point>       0.15,        0.04,      -0.114</point>
+                <point>       0.15,           0,      -0.114</point>
+            </frame>
+            <frame>
+                <x_panels>3</x_panels>
+                <Position>       0.25,           0,           0</Position>
+                <point>       0.25,           0,     -0.0188</point>
+                <point>       0.25,        0.04,     -0.0188</point>
+                <point>       0.25,        0.04,     -0.0664</point>
+                <point>       0.25,        0.04,      -0.114</point>
+                <point>       0.25,           0,      -0.114</point>
+            </frame>
+            <frame>
+                <x_panels>3</x_panels>
+                <Position>        0.3,           0,           0</Position>
+                <point>        0.3,           0,     -0.0177</point>
+                <point>        0.3,        0.04,     -0.0177</point>
+                <point>        0.3,        0.04,     -0.0647</point>
+                <point>        0.3,        0.04,     -0.1116</point>
+                <point>        0.3,           0,     -0.1116</point>
+            </frame>
+            <frame>
+                <x_panels>3</x_panels>
+                <Position>       0.45,           0,           0</Position>
+                <point>       0.45,           0,     -0.0235</point>
+                <point>       0.45,      0.0326,     -0.0235</point>
+                <point>       0.45,      0.0326,     -0.0624</point>
+                <point>       0.45,      0.0326,     -0.1012</point>
+                <point>       0.45,           0,     -0.1012</point>
+            </frame>
+            <frame>
+                <x_panels>3</x_panels>
+                <Position>        0.6,           0,           0</Position>
+                <point>        0.6,           0,     -0.0316</point>
+                <point>        0.6,      0.0253,     -0.0316</point>
+                <point>        0.6,      0.0253,     -0.0612</point>
+                <point>        0.6,      0.0253,     -0.0909</point>
+                <point>        0.6,           0,     -0.0909</point>
+            </frame>
+            <frame>
+                <x_panels>3</x_panels>
+                <Position>        0.7,           0,           0</Position>
+                <point>        0.7,           0,      -0.035</point>
+                <point>        0.7,      0.0204,      -0.035</point>
+                <point>        0.7,      0.0204,     -0.0595</point>
+                <point>        0.7,      0.0204,      -0.084</point>
+                <point>        0.7,           0,      -0.084</point>
+            </frame>
+            <frame>
+                <x_panels>3</x_panels>
+                <Position>      0.831,           0,           0</Position>
+                <point>      0.831,           0,      -0.035</point>
+                <point>      0.831,       0.014,      -0.035</point>
+                <point>      0.831,       0.014,      -0.055</point>
+                <point>      0.831,       0.014,      -0.075</point>
+                <point>      0.831,           0,      -0.075</point>
+            </frame>
+        </body>
+        <wing>
+            <Name>Main Wing</Name>
+            <Type>MAINWING</Type>
+            <Color>
+                <red>171</red>
+                <green>158</green>
+                <blue>144</blue>
+                <alpha>255</alpha>
+            </Color>
+            <Description>NACA 2412 wing, 1960 mm span, 300 mm root chord (constant across the 80 mm fuselage), 210 mm tip chord, LE swept back 27 mm, no dihedral, no washout.</Description>
+            <Position>          0,           0,           0</Position>
+            <Tilt_angle>  3.000</Tilt_angle>
+            <Symetric>true</Symetric>
+            <isFin>false</isFin>
+            <isDoubleFin>false</isDoubleFin>
+            <isSymFin>false</isSymFin>
+            <Inertia>
+                <Volume_Mass>  0.000</Volume_Mass>
+            </Inertia>
+            <Sections>
+                <Section>
+                    <y_position>  0.000</y_position>
+                    <Chord>  0.300</Chord>
+                    <xOffset>  0.000</xOffset>
+                    <Dihedral>  0.000</Dihedral>
+                    <Twist>  0.000</Twist>
+                    <x_number_of_panels>13</x_number_of_panels>
+                    <x_panel_distribution>COSINE</x_panel_distribution>
+                    <y_number_of_panels>2</y_number_of_panels>
+                    <y_panel_distribution>UNIFORM</y_panel_distribution>
+                    <Left_Side_FoilName>NACA 2412</Left_Side_FoilName>
+                    <Right_Side_FoilName>NACA 2412</Right_Side_FoilName>
+                </Section>
+                <Section>
+                    <y_position>  0.040</y_position>
+                    <Chord>  0.300</Chord>
+                    <xOffset>  0.000</xOffset>
+                    <Dihedral>  0.000</Dihedral>
+                    <Twist>  0.000</Twist>
+                    <x_number_of_panels>13</x_number_of_panels>
+                    <x_panel_distribution>COSINE</x_panel_distribution>
+                    <y_number_of_panels>20</y_number_of_panels>
+                    <y_panel_distribution>INVERSE SINE</y_panel_distribution>
+                    <Left_Side_FoilName>NACA 2412</Left_Side_FoilName>
+                    <Right_Side_FoilName>NACA 2412</Right_Side_FoilName>
+                </Section>
+                <Section>
+                    <y_position>  0.980</y_position>
+                    <Chord>  0.210</Chord>
+                    <xOffset>  0.027</xOffset>
+                    <Dihedral>  0.000</Dihedral>
+                    <Twist>  0.000</Twist>
+                    <x_number_of_panels>13</x_number_of_panels>
+                    <x_panel_distribution>COSINE</x_panel_distribution>
+                    <y_number_of_panels>5</y_number_of_panels>
+                    <y_panel_distribution>UNIFORM</y_panel_distribution>
+                    <Left_Side_FoilName>NACA 2412</Left_Side_FoilName>
+                    <Right_Side_FoilName>NACA 2412</Right_Side_FoilName>
+                </Section>
+            </Sections>
+        </wing>
+        <wing>
+            <Name>Elevator</Name>
+            <Type>ELEVATOR</Type>
+            <Color>
+                <red>200</red>
+                <green>173</green>
+                <blue>203</blue>
+                <alpha>255</alpha>
+            </Color>
+            <Description>Horizontal tail (stabiliser + elevator), NACA 0009, 600 mm span, 155 mm chord, set at 0 deg.</Description>
+            <Position>      0.738,           0,      -0.045</Position>
+            <Tilt_angle>  0.000</Tilt_angle>
+            <Symetric>true</Symetric>
+            <isFin>false</isFin>
+            <isDoubleFin>false</isDoubleFin>
+            <isSymFin>false</isSymFin>
+            <Inertia>
+                <Volume_Mass>  0.000</Volume_Mass>
+            </Inertia>
+            <Sections>
+                <Section>
+                    <y_position>  0.000</y_position>
+                    <Chord>  0.155</Chord>
+                    <xOffset>  0.000</xOffset>
+                    <Dihedral>  0.000</Dihedral>
+                    <Twist>  0.000</Twist>
+                    <x_number_of_panels>7</x_number_of_panels>
+                    <x_panel_distribution>COSINE</x_panel_distribution>
+                    <y_number_of_panels>10</y_number_of_panels>
+                    <y_panel_distribution>UNIFORM</y_panel_distribution>
+                    <Left_Side_FoilName>NACA 0009</Left_Side_FoilName>
+                    <Right_Side_FoilName>NACA 0009</Right_Side_FoilName>
+                </Section>
+                <Section>
+                    <y_position>  0.300</y_position>
+                    <Chord>  0.155</Chord>
+                    <xOffset>  0.000</xOffset>
+                    <Dihedral>  0.000</Dihedral>
+                    <Twist>  0.000</Twist>
+                    <x_number_of_panels>13</x_number_of_panels>
+                    <x_panel_distribution>COSINE</x_panel_distribution>
+                    <y_number_of_panels>7</y_number_of_panels>
+                    <y_panel_distribution>UNIFORM</y_panel_distribution>
+                    <Left_Side_FoilName>NACA 0009</Left_Side_FoilName>
+                    <Right_Side_FoilName>NACA 0009</Right_Side_FoilName>
+                </Section>
+            </Sections>
+        </wing>
+        <wing>
+            <Name>Fin</Name>
+            <Type>FIN</Type>
+            <Color>
+                <red>177</red>
+                <green>121</green>
+                <blue>169</blue>
+                <alpha>255</alpha>
+            </Color>
+            <Description>Fin + rudder, NACA 0009, 270 mm tall above the fuselage deck, chord 230 mm at the root and 150 mm at the tip.</Description>
+            <Position>      0.663,           0,      -0.035</Position>
+            <Tilt_angle>  0.000</Tilt_angle>
+            <Symetric>true</Symetric>
+            <isFin>true</isFin>
+            <isDoubleFin>false</isDoubleFin>
+            <isSymFin>false</isSymFin>
+            <Inertia>
+                <Volume_Mass>  0.000</Volume_Mass>
+            </Inertia>
+            <Sections>
+                <Section>
+                    <y_position>  0.000</y_position>
+                    <Chord>  0.230</Chord>
+                    <xOffset>  0.000</xOffset>
+                    <Dihedral>  0.000</Dihedral>
+                    <Twist>  0.000</Twist>
+                    <x_number_of_panels>7</x_number_of_panels>
+                    <x_panel_distribution>UNIFORM</x_panel_distribution>
+                    <y_number_of_panels>7</y_number_of_panels>
+                    <y_panel_distribution>COSINE</y_panel_distribution>
+                    <Left_Side_FoilName>NACA 0009</Left_Side_FoilName>
+                    <Right_Side_FoilName>NACA 0009</Right_Side_FoilName>
+                </Section>
+                <Section>
+                    <y_position>  0.270</y_position>
+                    <Chord>  0.150</Chord>
+                    <xOffset>  0.080</xOffset>
+                    <Dihedral>  0.000</Dihedral>
+                    <Twist>  0.000</Twist>
+                    <x_number_of_panels>13</x_number_of_panels>
+                    <x_panel_distribution>COSINE</x_panel_distribution>
+                    <y_number_of_panels>5</y_number_of_panels>
+                    <y_panel_distribution>UNIFORM</y_panel_distribution>
+                    <Left_Side_FoilName>NACA 0009</Left_Side_FoilName>
+                    <Right_Side_FoilName>NACA 0009</Right_Side_FoilName>
+                </Section>
+            </Sections>
+        </wing>
+    </Plane>
+</explane>

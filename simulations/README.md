@@ -2,7 +2,7 @@
 
 These are whole-plane simulations of the DBFC 2026 plane in this repository. They include the wing, the tail and fin, and the fuselage. They were run in **XFLR5 v6.62**, a free program for model aircraft.
 
-The airfoil polars and the wing-only results are in the **naca2412-rc-wing** repository, in its `simulations` folder. This folder builds on them.
+The NACA 2412 airfoil polars and the wing-only results are in the **naca2412-rc-wing** repository, in its `simulations` folder. This folder builds on them. The polars of the tail airfoil (NACA 0009) are here, in `polars/`.
 
 ![The plane with its fuselage in XFLR5, with the lift along the span drawn in green](images/xflr5-plane-with-fuselage.jpg)
 
@@ -35,7 +35,7 @@ All the dimensions were measured from the SolidWorks model:
 - **Tail:**
   - Horizontal tail: NACA 0009, 600 × 155 mm, set at **0°**. Its leading edge is 738 mm behind the wing's leading edge and 45 mm below it.
   - Fin: NACA 0009, 270 mm tall. Its chord is 230 mm at the root and 150 mm at the tip.
-  - The tail ribs in the CAD are 9% thick, so the NACA 0009 is a close match.
+  - The tail ribs in the CAD are 9% thick, so the NACA 0009 is a close match. Its XFoil polars, at Reynolds numbers from 30k to 3M, are in `polars/`.
 - **Fuselage:** XFLR5 cannot import a SolidWorks or STL model. Instead, it builds a fuselage from cross-sections. The fuselage was sliced at **17 stations** from the spinner to the tail, and each cross-section was entered with its true width, top and bottom (`fuselage-body.txt`). This model includes:
   - the spinner and motor;
   - the 80 × 114 mm box;
@@ -112,6 +112,7 @@ The maximum CL of 1.2 comes from the wing-only run, where the first wing section
 |---|---|
 | `naca2412-rc-plane.xfl` | The XFLR5 project: airfoils, polars, the wing on its own, the plane without the fuselage, and the plane with the fuselage, each with its analysis and operating points. Open it in XFLR5 v6.62 or newer. |
 | `naca2412-rc-plane-with-fuselage.xml`, `naca2412-rc-plane-no-fuselage.xml` | The two plane definitions in XFLR5's XML format (Plane → Import plane from XML) |
+| `polars/` | The 12 NACA 0009 tail-airfoil polars as text, at Re 30k to 3M (the NACA 2412 polars are in the wing repository) |
 | `fuselage-body.txt` | The 17 fuselage cross-sections, in XFLR5's body text format (Body editor → Other → Import body definition from a text file) |
 | `plane_with-fuselage_polar_T1_12ms.txt`, `plane_no-fuselage_polar_T1_12ms.txt` | Whole-plane polars at a fixed speed of 12 m/s: CL, CD and Cm against α. Here α is the fuselage angle; the wing sits 3° higher. |
 | `*_oppoint_alpha*.txt` | Lift and drag along the span at single angles |

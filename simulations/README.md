@@ -6,6 +6,8 @@ The NACA 2412 airfoil polars and the wing-only results are in the **naca2412-rc-
 
 ![The plane with its fuselage in XFLR5, with the lift along the span drawn in green](images/xflr5-plane-with-fuselage.jpg)
 
+Simulations were set up and run with help from an AI assistant.
+
 ## Results at a glance
 
 | What | Wing + tail only | With the fuselage |

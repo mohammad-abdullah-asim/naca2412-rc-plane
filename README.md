@@ -1,6 +1,7 @@
 # NACA 2412 RC Plane: Open-Source CAD with Internal Structure
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24991026.svg)](https://doi.org/10.5281/zenodo.24991026)
 
 A SolidWorks model of a complete built-up RC plane: a 1.96 m **NACA 2412** wing, a sheet-box fuselage, a conventional tail and tricycle landing gear. It was **built and flown at DBFC 2026 (GIKI, Pakistan)**. The internal structure is modelled, not just the outer shape: formers, doublers, trays, the payload bay with its doors and latches, and the built-up tail with its ribs and spars. Cut files for every flat wood part of the fuselage and tail, printable 1:1 templates and a general-arrangement drawing are included.
 
@@ -102,7 +103,7 @@ naca2412-rc-plane/
 
 ## How to cite
 
-If you use or adapt this design, please credit it. Use the **"Cite this repository"** button on GitHub.
+If you use or adapt this design, please credit it. Use the **"Cite this repository"** button on GitHub, or cite the DOI [10.5281/zenodo.24991026](https://doi.org/10.5281/zenodo.24991026), which always points to the latest version.
 
 ## License
 

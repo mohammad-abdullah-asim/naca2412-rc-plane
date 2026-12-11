@@ -5,9 +5,9 @@ type: dataset
 authors:
   - family-names: "Asim"
     given-names: "Mohammad Abdullah"
-version: 1.0.0
+version: 1.1.0
 doi: 10.5281/zenodo.24991026
-date-released: 2026-12-09
+date-released: 2026-12-11
 license: CC-BY-4.0
 repository-code: "https://github.com/mohammad-abdullah-asim/naca2412-rc-plane"
 abstract: >-
@@ -17,7 +17,8 @@ abstract: >-
   modelled: formers, doublers, trays, a two-door payload bay with latches,
   and a built-up tail with ribs and spars. Includes a STEP file, DXF cut
   files for every flat wood part of the fuselage and tail, printable 1:1
-  templates and a general-arrangement drawing.
+  templates, a general-arrangement drawing, and XFLR5 aerodynamic
+  simulations of the whole plane with and without its fuselage.
 keywords:
   - RC aircraft
   - aircraft design
@@ -25,3 +26,5 @@ keywords:
   - DBFC
   - CAD
   - SolidWorks
+  - XFLR5
+  - aerodynamics

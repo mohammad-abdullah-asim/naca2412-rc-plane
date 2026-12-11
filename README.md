@@ -71,6 +71,19 @@ All the main dimensions are on the general-arrangement drawing in `drawings/`.
 
 The plane that flew was cut from a version of these parts laid out on the builder's own sheets, with a few material substitutions for what was available locally. The files here come straight from the model.
 
+## Simulations
+
+The `simulations/` folder has aerodynamic simulations of the whole plane, made in XFLR5 (a free analysis program for model aircraft). The plane was run twice: as wing and tail only, and again with its fuselage, which was built in XFLR5 from 17 cross-sections measured from this model. The drag of the parts XFLR5 cannot calculate (skin friction, the blunt nose and the landing gear) was estimated by hand and added.
+
+- **Neutral point:** 120 mm behind the wing's leading edge at the root rib. The fuselage moves it forward from 130 mm.
+- **Recommended CG for first flights:** 70–85 mm behind the leading edge at the root rib. Never put it further back than about 94 mm.
+- **Best lift-to-drag ratio:** about 13.4 with the fuselage and landing gear, against about 21 without them.
+- **Stall speed:** about 7.3 m/s at a flying weight of 2 kg, flaps up.
+
+All the plots, settings and limits, and the XFLR5 project file, are in [simulations/README.md](simulations/README.md). The airfoil polars and wing-only results are in the [naca2412-rc-wing](https://github.com/mohammad-abdullah-asim/naca2412-rc-wing) project.
+
+![Pitch stability and where to put the CG](simulations/images/pitch-stability.png)
+
 ## Not included
 
 - **Wing internals and wing cut files:** see the [naca2412-rc-wing](https://github.com/mohammad-abdullah-asim/naca2412-rc-wing) project. The wing parts are in this model too, but the cut files here cover the fuselage and tail only.
@@ -86,6 +99,7 @@ naca2412-rc-plane/
 ├── cut-files/                       DXF outlines, parts list and 1:1 PDF templates (fuselage and tail)
 ├── drawings/                        general-arrangement drawing with the main dimensions and specifications
 ├── images/                          renders
+├── simulations/                     XFLR5 project and whole-plane analysis, with and without the fuselage (see its README)
 ├── naca2412-rc-plane-preview.stl    3D preview (click it on GitHub to rotate the model)
 ├── CITATION.cff
 ├── LICENSE.md

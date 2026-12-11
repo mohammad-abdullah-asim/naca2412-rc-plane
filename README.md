@@ -80,7 +80,7 @@ The `simulations/` folder has aerodynamic simulations of the whole plane, made i
 - **Best lift-to-drag ratio:** about 13.4 with the fuselage and landing gear, against about 21 without them.
 - **Stall speed:** about 7.3 m/s at a flying weight of 2 kg, flaps up.
 
-All the plots, settings and limits, and the XFLR5 project file, are in [simulations/README.md](simulations/README.md). The airfoil polars and wing-only results are in the [naca2412-rc-wing](https://github.com/mohammad-abdullah-asim/naca2412-rc-wing) project.
+All the plots, settings and limits, and the XFLR5 project file, are in [simulations/README.md](simulations/README.md). The NACA 2412 airfoil polars and wing-only results are in the [naca2412-rc-wing](https://github.com/mohammad-abdullah-asim/naca2412-rc-wing) project.
 
 ![Pitch stability and where to put the CG](simulations/images/pitch-stability.png)
 
